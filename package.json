@@ -1,12 +1,12 @@
 {
-  "name": "@turbowarp/scratch-storage",
+  "name": "@failfish-studio/scratch-storage",
   "version": "3.0.0",
   "description": "Load and store project and asset files for Scratch 3.0",
   "license": "BSD-3-Clause",
-  "homepage": "https://github.com/TurboWarp/scratch-storage#readme",
+  "homepage": "https://failfish-studio.github.io/scratch-storage",
   "repository": {
     "type": "git",
-    "url": "https://github.com/TurboWarp/scratch-storage.git"
+    "url": "https://github.com/failfish-Studio/scratch-storage.git"
   },
   "main": "./src/index.js",
   "files": [
