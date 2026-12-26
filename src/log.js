@@ -1,3 +1,3 @@
-const nanolog = require('@turbowarp/nanolog');
+const nanolog = require('@failfish-studio/nanolog');
 
 module.exports = nanolog('storage');
